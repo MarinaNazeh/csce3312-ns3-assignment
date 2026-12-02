@@ -1,5 +1,12 @@
 # CSCE 3312 – ns-3 Network Simulation Assignment
 
+## Links
+
+- **Source code (GitHub, public):** https://github.com/MarinaNazeh/csce3312-ns3-assignment
+- **part (c) source on Ideone (public):** https://ideone.com/yaKULx
+  The Ideone paste shows a compilation error because Ideone does not have ns-3 headers. It is included as the source-code link the assignment asks for. The simulation was built and run with ns-3.42.
+
+
 ## Run commands
 
 The source files should be copied into `<ns-3>/scratch/`. Run the commands from the ns-3 root directory using ns-3.42.
