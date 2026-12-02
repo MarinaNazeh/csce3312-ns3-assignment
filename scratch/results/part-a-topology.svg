@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="30" font-size="18" font-weight="bold">Part (a): static-routing topology</text>
+<text x="20" y="50" font-size="12" fill="#444">Two Ethernet LANs, six routers, eight point-to-point core links</text>
+<rect x="14" y="172" width="100" height="56" rx="6" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="64" y="194" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">Host A</text>
+<text x="64" y="212" font-size="11" font-weight="normal" text-anchor="middle" fill="#111">10.22.1.2</text>
+<line x1="114" y1="200" x2="136" y2="200" stroke="#2b5797" stroke-width="2"/>
+<rect x="136" y="150" width="66" height="100" rx="6" fill="#eef4ff" stroke="#2b5797" stroke-width="1.5"/>
+<text x="169" y="176" font-size="12" font-weight="bold" text-anchor="middle" fill="#111">LAN A</text>
+<text x="169" y="192" font-size="10" font-weight="normal" text-anchor="middle" fill="#111">10.22.1.0/24</text>
+<text x="169" y="208" font-size="9" font-weight="normal" text-anchor="middle" fill="#111">CSMA 80 Mbps,</text>
+<text x="169" y="220" font-size="9" font-weight="normal" text-anchor="middle" fill="#111">8 µs, switch</text>
+<line x1="202" y1="200" x2="226" y2="200" stroke="#2b5797" stroke-width="2"/>
+<line x1="784" y1="200" x2="808" y2="200" stroke="#2b5797" stroke-width="2"/>
+<rect x="808" y="150" width="66" height="100" rx="6" fill="#eef4ff" stroke="#2b5797" stroke-width="1.5"/>
+<text x="841" y="176" font-size="12" font-weight="bold" text-anchor="middle" fill="#111">LAN B</text>
+<text x="841" y="192" font-size="10" font-weight="normal" text-anchor="middle" fill="#111">10.22.6.0/24</text>
+<text x="841" y="208" font-size="9" font-weight="normal" text-anchor="middle" fill="#111">CSMA 80 Mbps,</text>
+<text x="841" y="220" font-size="9" font-weight="normal" text-anchor="middle" fill="#111">8 µs, switch</text>
+<line x1="874" y1="200" x2="886" y2="200" stroke="#2b5797" stroke-width="2"/>
+<rect x="886" y="172" width="100" height="56" rx="6" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="936" y="194" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">Host B</text>
+<text x="936" y="212" font-size="11" font-weight="normal" text-anchor="middle" fill="#111">10.22.6.2</text>
+<line x1="250" y1="200" x2="430" y2="95" stroke="#c05000" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="230.0" y="77.5" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="300.0" y="91.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.12.0/30</text>
+<text x="300.0" y="104.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R1 10.22.12.1 / R2 10.22.12.2</text>
+<text x="300.0" y="116.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<line x1="250" y1="200" x2="430" y2="305" stroke="#1b7f3b" stroke-width="3"/>
+<rect x="230.0" y="262.5" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="300.0" y="276.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.13.0/30</text>
+<text x="300.0" y="289.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R1 10.22.13.1 / R3 10.22.13.2</text>
+<text x="300.0" y="301.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<line x1="430" y1="95" x2="430" y2="305" stroke="#9a9a9a" stroke-width="3"/>
+<rect x="400.0" y="170.0" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="470.0" y="184.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.23.0/30</text>
+<text x="470.0" y="197.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R2 10.22.23.1 / R3 10.22.23.2</text>
+<text x="470.0" y="209.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<line x1="430" y1="95" x2="610" y2="95" stroke="#c05000" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="450.0" y="35.0" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="520.0" y="49.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.24.0/30</text>
+<text x="520.0" y="62.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R2 10.22.24.1 / R4 10.22.24.2</text>
+<text x="520.0" y="74.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<line x1="430" y1="305" x2="610" y2="305" stroke="#1b7f3b" stroke-width="3"/>
+<rect x="450.0" y="305.0" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="520.0" y="319.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.35.0/30</text>
+<text x="520.0" y="332.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R3 10.22.35.1 / R5 10.22.35.2</text>
+<text x="520.0" y="344.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<line x1="610" y1="95" x2="610" y2="305" stroke="#9a9a9a" stroke-width="3"/>
+<rect x="580.0" y="170.0" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="650.0" y="184.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.45.0/30</text>
+<text x="650.0" y="197.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R4 10.22.45.1 / R5 10.22.45.2</text>
+<text x="650.0" y="209.0" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<line x1="610" y1="95" x2="760" y2="200" stroke="#c05000" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="655.0" y="77.5" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="725.0" y="91.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.46.0/30</text>
+<text x="725.0" y="104.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R4 10.22.46.1 / R6 10.22.46.2</text>
+<text x="725.0" y="116.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<line x1="610" y1="305" x2="760" y2="200" stroke="#1b7f3b" stroke-width="3"/>
+<rect x="655.0" y="262.5" width="140" height="42" rx="4" fill="#fff" stroke="#ccc" stroke-width="0.8" opacity="0.95"/>
+<text x="725.0" y="276.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#111">10.22.56.0/30</text>
+<text x="725.0" y="289.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">R5 10.22.56.1 / R6 10.22.56.2</text>
+<text x="725.0" y="301.5" font-size="9" font-weight="normal" text-anchor="middle" fill="#333">PtP 30 Mbps, 4 ms</text>
+<circle cx="250" cy="200" r="24" fill="#fff8e6" stroke="#333" stroke-width="2"/>
+<text x="250" y="205" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">R1</text>
+<circle cx="430" cy="95" r="24" fill="#fff8e6" stroke="#333" stroke-width="2"/>
+<text x="430" y="100" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">R2</text>
+<circle cx="430" cy="305" r="24" fill="#fff8e6" stroke="#333" stroke-width="2"/>
+<text x="430" y="310" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">R3</text>
+<circle cx="610" cy="95" r="24" fill="#fff8e6" stroke="#333" stroke-width="2"/>
+<text x="610" y="100" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">R4</text>
+<circle cx="610" cy="305" r="24" fill="#fff8e6" stroke="#333" stroke-width="2"/>
+<text x="610" y="310" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">R5</text>
+<circle cx="760" cy="200" r="24" fill="#fff8e6" stroke="#333" stroke-width="2"/>
+<text x="760" y="205" font-size="13" font-weight="bold" text-anchor="middle" fill="#111">R6</text>
+<text x="250" y="246" font-size="10" font-weight="normal" text-anchor="middle" fill="#2b5797">LAN A gateway 10.22.1.1</text>
+<text x="760" y="246" font-size="10" font-weight="normal" text-anchor="middle" fill="#2b5797">LAN B gateway 10.22.6.1</text>
+<line x1="20" y1="350" x2="60" y2="350" stroke="#1b7f3b" stroke-width="3"/><text x="68" y="354" font-size="11" font-weight="normal" text-anchor="start" fill="#111">Forward path, Host A to Host B (data): Host A - R1 - R3 - R5 - R6 - Host B</text>
+<line x1="20" y1="372" x2="60" y2="372" stroke="#c05000" stroke-width="3" stroke-dasharray="7 4"/><text x="68" y="376" font-size="11" font-weight="normal" text-anchor="start" fill="#111">Return path, Host B to Host A (ACKs): Host B - R6 - R4 - R2 - R1 - Host A</text>
+<text x="20" y="400" font-size="10" font-weight="normal" text-anchor="start" fill="#444">Each /30 subnet: the lower-numbered router gets .1, the other gets .2. Core links are PointToPoint 30 Mbps, 4 ms (MTU default).</text>
+<text x="20" y="416" font-size="10" font-weight="normal" text-anchor="start" fill="#444">Each LAN is a CSMA segment per host to one bridged switch node. R2-R3 (10.22.23.0/30) is created but no static route uses it.</text>
+</svg>

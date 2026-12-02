@@ -1,0 +1,24 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+ns-3 version: 3.42 | UDP echo PacketSize=3000 B, MaxPackets=5, Interval=1 s, MTUs: LAN 4000 / Core1 1400 / Core2 900
+At time +2s client sent 3000 bytes to 10.66.3.2 port 9
+At time +3s client sent 3000 bytes to 10.66.3.2 port 9
+At time +3.00337s server received 3000 bytes from 10.66.1.2 port 49153
+At time +3.00337s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +4s client sent 3000 bytes to 10.66.3.2 port 9
+At time +4.00336s server received 3000 bytes from 10.66.1.2 port 49153
+At time +4.00336s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +4.00665s client received 3000 bytes from 10.66.3.2 port 9
+At time +5s client sent 3000 bytes to 10.66.3.2 port 9
+At time +5.00336s server received 3000 bytes from 10.66.1.2 port 49153
+At time +5.00336s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +5.00665s client received 3000 bytes from 10.66.3.2 port 9
+At time +6s client sent 3000 bytes to 10.66.3.2 port 9
+At time +6.00336s server received 3000 bytes from 10.66.1.2 port 49153
+At time +6.00336s server sent 3000 bytes to 10.66.1.2 port 49153
+At time +6.00666s client received 3000 bytes from 10.66.3.2 port 9
+
+Host A sent 5 datagrams x 3000 B = 15000 B of payload
+Host B received 4 datagrams, 12000 B of payload (INCOMPLETE)
+Host A received 3 echo replies, 9000 B (INCOMPLETE)
+Generated traces: finalq-lanA-3000B-*.pcap/.tr, finalq-lanB-3000B-*.pcap/.tr, finalq-core1-3000B-*.pcap/.tr, finalq-core2-3000B-*.pcap/.tr, finalq-routing-tables-3000.txt

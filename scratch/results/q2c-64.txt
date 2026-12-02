@@ -1,0 +1,28 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+ns-3 version: 3.42 | run: MaxBytes = 64 MiB (67108864 bytes), SendSize = 1448 bytes, stop = 45 s
+
+BytesReceived = 67108864 (64 MiB, expected 67108864)
+TCP transfer COMPLETE: all bytes received
+
+Forwarded packets per router (path evidence):
+  R1  A->B ack : 3
+  R1  A->B data : 46346
+  R1  B->A ack : 23176
+  R2  B->A ack : 23176
+  R3  A->B ack : 3
+  R3  A->B data : 46346
+  R4  B->A ack : 23176
+  R5  A->B ack : 3
+  R5  A->B data : 46346
+  R6  A->B ack : 3
+  R6  A->B data : 46346
+  R6  B->A ack : 23176
+
+FlowMonitor summary:
+  flow 10.22.1.2:49153 -> 10.22.6.2:9
+    tx: 46349 pkts / 69519016 B,  rx: 46349 pkts / 69519016 B
+    throughput: 29.7481 Mbps, avg delay: 23.7237 ms, lost: 0 pkts (0 %)
+  flow 10.22.6.2:9 -> 10.22.1.2:49153
+    tx: 23176 pkts / 1205156 B,  rx: 23176 pkts / 1205156 B
+    throughput: 0.516595 Mbps, avg delay: 12.1063 ms, lost: 0 pkts (0 %)

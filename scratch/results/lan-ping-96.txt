@@ -1,0 +1,47 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+ns-3 version: 3.42, payload=96 bytes, stop=11 s
+m_seq=0
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 0 TTL = 64
+m_seq=1
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 1 TTL = 64
+m_seq=2
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 2 TTL = 64
+m_seq=3
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 3 TTL = 64
+m_seq=4
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 4 TTL = 64
+m_seq=5
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 5 TTL = 64
+m_seq=6
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 6 TTL = 64
+m_seq=7
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 7 TTL = 64
+m_seq=8
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 8 TTL = 64
+m_seq=9
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 9 TTL = 64
+m_seq=10
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 10 TTL = 64
+m_seq=11
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 11 TTL = 64
+m_seq=12
+Received Echo Reply size  = 104 bytes from 10.44.7.20 id =  48879 seq = 12 TTL = 64
+PING 10.44.7.20 - 96 bytes of data; 124 bytes including ICMP and IPv4 headers.
+104 bytes from 10.44.7.20: icmp_seq=0 ttl=64 time=14.208 ms
+104 bytes from 10.44.7.20: icmp_seq=1 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=2 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=3 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=4 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=5 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=6 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=7 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=8 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=9 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=10 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=11 ttl=64 time=0.089 ms
+104 bytes from 10.44.7.20: icmp_seq=12 ttl=64 time=0.089 ms
+
+--- 10.44.7.20 ping statistics ---
+13 packets transmitted, 13 received, 0% packet loss, time 10000ms
+rtt min/avg/max/mdev = 0/1.077/14/3.883 ms

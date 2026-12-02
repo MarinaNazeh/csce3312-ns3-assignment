@@ -1,0 +1,28 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+ns-3 version: 3.42 | UDP echo PacketSize=600 B, MaxPackets=5, Interval=1 s, MTUs: LAN 4000 / Core1 1400 / Core2 900
+At time +2s client sent 600 bytes to 10.66.3.2 port 9
+At time +2.00555s server received 600 bytes from 10.66.1.2 port 49153
+At time +2.00555s server sent 600 bytes to 10.66.1.2 port 49153
+At time +2.0181s client received 600 bytes from 10.66.3.2 port 9
+At time +3s client sent 600 bytes to 10.66.3.2 port 9
+At time +3.00244s server received 600 bytes from 10.66.1.2 port 49153
+At time +3.00244s server sent 600 bytes to 10.66.1.2 port 49153
+At time +3.00488s client received 600 bytes from 10.66.3.2 port 9
+At time +4s client sent 600 bytes to 10.66.3.2 port 9
+At time +4.00244s server received 600 bytes from 10.66.1.2 port 49153
+At time +4.00244s server sent 600 bytes to 10.66.1.2 port 49153
+At time +4.00488s client received 600 bytes from 10.66.3.2 port 9
+At time +5s client sent 600 bytes to 10.66.3.2 port 9
+At time +5.00244s server received 600 bytes from 10.66.1.2 port 49153
+At time +5.00244s server sent 600 bytes to 10.66.1.2 port 49153
+At time +5.00488s client received 600 bytes from 10.66.3.2 port 9
+At time +6s client sent 600 bytes to 10.66.3.2 port 9
+At time +6.00244s server received 600 bytes from 10.66.1.2 port 49153
+At time +6.00244s server sent 600 bytes to 10.66.1.2 port 49153
+At time +6.00488s client received 600 bytes from 10.66.3.2 port 9
+
+Host A sent 5 datagrams x 600 B = 3000 B of payload
+Host B received 5 datagrams, 3000 B of payload (complete)
+Host A received 5 echo replies, 3000 B (complete)
+Generated traces: finalq-lanA-600B-*.pcap/.tr, finalq-lanB-600B-*.pcap/.tr, finalq-core1-600B-*.pcap/.tr, finalq-core2-600B-*.pcap/.tr, finalq-routing-tables-600.txt
